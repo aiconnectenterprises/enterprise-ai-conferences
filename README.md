@@ -1,8 +1,8 @@
 # Enterprise AI Conferences 2027
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) ![Last verified](https://img.shields.io/badge/last%20verified-2026--12--19-blue)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) ![Last verified](https://img.shields.io/badge/last%20verified-2026--12--21-blue)
 
-The main enterprise AI conferences in 2027 include Gartner Data & Analytics Summit (Orlando, March 8–10), NVIDIA GTC (San Jose, March 15–18), RSAC (San Francisco, April 5–8), Google Cloud Next (Las Vegas, April 13–15), Snowflake Summit and Databricks Data + AI Summit (San Francisco, June), Ai4 and Black Hat (Las Vegas, August), Dreamforce (September), Gartner IT Symposium/Xpo (October), AWS re:Invent (November–December) and The AI Summit New York (December). This directory lists 47 in-person events and 50 free virtual webinars for enterprise data, AI, security and governance leaders, by month, city and audience, with every date checked against the organizer's own site.
+The main enterprise AI conferences in 2027 include Gartner Data & Analytics Summit (Orlando, March 8–10), NVIDIA GTC (San Jose, March 15–18), IAPP Global Summit (Washington, DC, March 21–24), RSAC (San Francisco, April 5–8), Google Cloud Next (Las Vegas, April 13–15), Snowflake Summit, Databricks Data + AI Summit and AI Engineer World's Fair (San Francisco, June), Ai4 and Black Hat (Las Vegas, August), Dreamforce (September), World Summit AI (Amsterdam) and Gartner IT Symposium/Xpo (October), AWS re:Invent (November–December) and The AI Summit New York (December). This directory lists 54 in-person events and 50 free virtual webinars for enterprise data, AI, security and governance leaders, by month, city and audience, with every date checked against the organizer's own site.
 
 Data is also available as [CSV](data/events-2027.csv) and [JSON](data/events-2027.json). Spotted a change or a missing event? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -40,7 +40,9 @@ Data is also available as [CSV](data/events-2027.csv) and [JSON](data/events-202
 |---|---|---|---|---|---|
 | Mar 7–10 | HumanX 2027 | Las Vegas | HumanX | Executives, founders, investors | [Website](https://www.humanx.co/) |
 | Mar 8–10 | Gartner Data & Analytics Summit 2027 | Orlando | Gartner | CDAOs, heads of AI, data and analytics leaders | [Website](https://www.gartner.com/en/conferences/na/data-analytics-us) |
+| Mar 10–11 | Big Data & AI World 2027 | London, UK | CloserStill Media | Chief data officers, data engineers, analytics and AI leaders | [Website](https://www.techshowlondon.co.uk/big-data-ai-world) |
 | Mar 15–18 | NVIDIA GTC 2027 | San Jose + virtual | NVIDIA | Developers, researchers, AI infrastructure leaders | [Website](https://www.nvidia.com/gtc/) |
+| Mar 21–24 | IAPP Global Summit 2027 | Washington, DC | IAPP | Privacy, AI governance and cybersecurity law professionals | [Website](https://iapp.org/conference/iapp-global-summit) |
 | Mar 24 | AI Enterprise Executive Dinner New York City 2027 | New York | AI Connect | Director+ data and AI leaders (about 25 per dinner) | [Website](https://aiconnect.enterprises/events/executive-dinners/new-york-city/) |
 
 ### April 2027
@@ -48,6 +50,7 @@ Data is also available as [CSV](data/events-2027.csv) and [JSON](data/events-202
 | Date | Event | City / Format | Organizer | Audience | Link |
 |---|---|---|---|---|---|
 | Apr 5–8 | RSAC 2027 Conference | San Francisco | RSAC | CISOs and security professionals | [Website](https://www.rsaconference.com/) |
+| Apr 5–8 | IAPP UK Intensive + AI Governance Global 2027 | London, UK | IAPP | Privacy and AI governance professionals | [Website](https://iapp.org/conference/iapp-uk-intensive) |
 | Apr 7 | AI Enterprise Executive Dinner Miami 2027 | Miami | AI Connect | Director+ data and AI leaders (about 25 per dinner) | [Website](https://aiconnect.enterprises/events/executive-dinners/miami/) |
 | Apr 13–15 | Google Cloud Next 2027 | Las Vegas | Google Cloud | Cloud, data and AI practitioners and leaders | [Website](https://cloud.withgoogle.com/next) |
 | Apr 14 | AI Enterprise Executive Dinner at Google Cloud Next 2027 | Las Vegas | AI Connect | Director+ data and AI leaders (about 25 per dinner) | [Website](https://aiconnect.enterprises/events/executive-dinners/google-cloud-next/) |
@@ -72,10 +75,13 @@ Data is also available as [CSV](data/events-2027.csv) and [JSON](data/events-202
 | Jun 8 | AI Enterprise Executive Dinner at Snowflake Summit 2027 | San Francisco | AI Connect | Director+ data and AI leaders (about 25 per dinner) | [Website](https://aiconnect.enterprises/events/executive-dinners/snowflake-summit/) |
 | Jun 9–10 | Microsoft Build 2027 | San Francisco + virtual | Microsoft | Developers | [Website](https://build.microsoft.com/) |
 | Jun 9–10 | The AI Summit London 2027 | London, UK | Informa | Enterprise AI leaders and practitioners | [Website](https://london.theaisummit.com/) |
+| Jun 14–16 | Gartner Cybersecurity & Risk Management Summit 2027 | National Harbor, MD | Gartner | CISOs and cybersecurity leaders | [Website](https://www.gartner.com/en/conferences/na/security-risk-management-us) |
 | Jun 16–17 | AI & Big Data Expo North America 2027 | San Jose | TechEx | Enterprise AI and data practitioners | [Website](https://www.ai-expo.net/northamerica/) |
 | Jun 16 | ALIGN AI Executive Summit Dallas 2027 | Dallas | AI Connect | Director+ data and AI executives (invite-only, about 125) | [Website](https://aiconnect.enterprises/events/align/dallas/) |
+| Jun 16–19 | VivaTech 2027 | Paris, France | VivaTech | Startups, enterprises and investors | [Website](https://vivatech.com/) |
 | Jun 21–24 | Databricks Data + AI Summit 2027 | San Francisco + virtual | Databricks | Data engineers, ML engineers, data leaders | [Website](https://www.databricks.com/dataaisummit) |
 | Jun 22 | AI Enterprise Executive Dinner at Databricks Summit 2027 | San Francisco | AI Connect | Director+ data and AI leaders (about 25 per dinner) | [Website](https://aiconnect.enterprises/events/executive-dinners/databricks-summit/) |
+| Jun 29 – Jul 1 | AI Engineer World's Fair 2027 | San Francisco | AI Engineer | AI engineers, founders and AI leaders | [Website](https://www.ai.engineer/worldsfair/2027) |
 | Jun 30 | AI Enterprise Executive Dinner Houston 2027 | Houston | AI Connect | Director+ data and AI leaders (about 25 per dinner) | [Website](https://aiconnect.enterprises/events/executive-dinners/houston/) |
 
 ### July 2027
@@ -110,6 +116,7 @@ Data is also available as [CSV](data/events-2027.csv) and [JSON](data/events-202
 | Date | Event | City / Format | Organizer | Audience | Link |
 |---|---|---|---|---|---|
 | Oct 6 | AI Enterprise Executive Dinner San Francisco 2027 | San Francisco | AI Connect | Director+ data and AI leaders (about 25 per dinner) | [Website](https://aiconnect.enterprises/events/executive-dinners/san-francisco/) |
+| Oct 6–7 | World Summit AI 2027 | Amsterdam, Netherlands | World Summit AI | Enterprise leaders, researchers and startups | [Website](https://worldsummit.ai/) |
 | Oct 18–21 | Gartner IT Symposium/Xpo 2027 | Orlando | Gartner | CIOs and IT executives | [Website](https://www.gartner.com/en/conferences/na/symposium-us) |
 | Oct 19 | COLLIDE AI Conference 2027 | Atlanta | AI Connect | Data and AI professionals (1K+ attendees) | [Website](https://aiconnect.enterprises/events/collide/) |
 | Oct 27 | ALIGN AI Executive Summit Washington, DC 2027 | Washington, DC | AI Connect | Director+ data and AI executives (invite-only, about 125) | [Website](https://aiconnect.enterprises/events/align/dc/) |
@@ -157,6 +164,7 @@ Data is also available as [CSV](data/events-2027.csv) and [JSON](data/events-202
 - **Jun 9–10**: [Microsoft Build 2027](https://build.microsoft.com/) (Microsoft)
 - **Jun 21–24**: [Databricks Data + AI Summit 2027](https://www.databricks.com/dataaisummit) (Databricks)
 - **Jun 22**: [AI Enterprise Executive Dinner at Databricks Summit 2027](https://aiconnect.enterprises/events/executive-dinners/databricks-summit/) (AI Connect)
+- **Jun 29 – Jul 1**: [AI Engineer World's Fair 2027](https://www.ai.engineer/worldsfair/2027) (AI Engineer)
 - **Aug 18**: [ALIGN AI Executive Summit San Francisco 2027](https://aiconnect.enterprises/events/align/san-francisco/) (AI Connect)
 - **Sep 21–23**: [Dreamforce 2027](https://www.salesforce.com/dreamforce/) (Salesforce)
 - **Oct 6**: [AI Enterprise Executive Dinner San Francisco 2027](https://aiconnect.enterprises/events/executive-dinners/san-francisco/) (AI Connect)
@@ -198,6 +206,8 @@ Data is also available as [CSV](data/events-2027.csv) and [JSON](data/events-202
 
 ### Washington, DC
 
+- **Mar 21–24**: [IAPP Global Summit 2027](https://iapp.org/conference/iapp-global-summit) (IAPP)
+- **Jun 14–16**, National Harbor, MD: [Gartner Cybersecurity & Risk Management Summit 2027](https://www.gartner.com/en/conferences/na/security-risk-management-us) (Gartner)
 - **Oct 27**: [ALIGN AI Executive Summit Washington, DC 2027](https://aiconnect.enterprises/events/align/dc/) (AI Connect)
 
 ### Los Angeles
@@ -207,7 +217,14 @@ Data is also available as [CSV](data/events-2027.csv) and [JSON](data/events-202
 ### London
 
 - **Feb 3–4**: [AI & Big Data Expo Global 2027](https://www.ai-expo.net/global/) (TechEx)
+- **Mar 10–11**: [Big Data & AI World 2027](https://www.techshowlondon.co.uk/big-data-ai-world) (CloserStill Media)
+- **Apr 5–8**: [IAPP UK Intensive + AI Governance Global 2027](https://iapp.org/conference/iapp-uk-intensive) (IAPP)
 - **Jun 9–10**: [The AI Summit London 2027](https://london.theaisummit.com/) (Informa)
+
+### Other European cities
+
+- **Jun 16–19**, Paris: [VivaTech 2027](https://vivatech.com/) (VivaTech)
+- **Oct 6–7**, Amsterdam: [World Summit AI 2027](https://worldsummit.ai/) (World Summit AI)
 
 ### Other U.S. cities
 
@@ -225,6 +242,7 @@ Data is also available as [CSV](data/events-2027.csv) and [JSON](data/events-202
 Events built for chief data, analytics and AI officers and their Director+ leaders.
 
 - **Mar 8–10**: [Gartner Data & Analytics Summit 2027](https://www.gartner.com/en/conferences/na/data-analytics-us) (Orlando, Gartner)
+- **Mar 10–11**: [Big Data & AI World 2027](https://www.techshowlondon.co.uk/big-data-ai-world) (London, UK, CloserStill Media)
 - **Mar 24**: [AI Enterprise Executive Dinner New York City 2027](https://aiconnect.enterprises/events/executive-dinners/new-york-city/) (New York, AI Connect)
 - **Apr 7**: [AI Enterprise Executive Dinner Miami 2027](https://aiconnect.enterprises/events/executive-dinners/miami/) (Miami, AI Connect)
 - **Apr 14**: [AI Enterprise Executive Dinner at Google Cloud Next 2027](https://aiconnect.enterprises/events/executive-dinners/google-cloud-next/) (Las Vegas, AI Connect)
@@ -257,7 +275,9 @@ Broad enterprise AI and IT leadership events.
 - **Mar 7–10**: [HumanX 2027](https://www.humanx.co/) (Las Vegas, HumanX)
 - **May 11–13**: [Info-Tech LIVE 2027](https://www.infotech.com/) (Las Vegas, Info-Tech Research Group)
 - **Jun 9–10**: [The AI Summit London 2027](https://london.theaisummit.com/) (London, UK, Informa)
+- **Jun 16–19**: [VivaTech 2027](https://vivatech.com/) (Paris, France, VivaTech)
 - **Aug 2–5**: [Ai4 2027](https://ai4.io/) (Las Vegas, Ai4)
+- **Oct 6–7**: [World Summit AI 2027](https://worldsummit.ai/) (Amsterdam, Netherlands, World Summit AI)
 - **Oct 18–21**: [Gartner IT Symposium/Xpo 2027](https://www.gartner.com/en/conferences/na/symposium-us) (Orlando, Gartner)
 - **Nov 9–10**: [Forrester Technology & Innovation Forum 2027](https://www.forrester.com/events/) (Chicago, Forrester)
 - **Dec 8–9**: [The AI Summit New York 2027](https://newyork.theaisummit.com/) (New York, Informa)
@@ -272,6 +292,7 @@ Security conferences with AI security programs, plus free AI security webinars.
 - **May 4**: [Plug & Play: Protecting Sensitive Data in an AI Workflow](https://aiconnect.enterprises/webinars/2027/plug-and-play-protecting-sensitive-data-in-an-ai-workflow/) (Online, AI Connect)
 - **May 20**: [Securing AI Agents: Identity, Permissions, and Safe Actions](https://aiconnect.enterprises/webinars/2027/securing-ai-agents-identity-permissions-and-safe-actions/) (Online, AI Connect)
 - **Jun 1**: [CISO + CAIO Roundtable: Aligning AI Adoption and Security](https://aiconnect.enterprises/webinars/2027/ciso-caio-roundtable-aligning-ai-adoption-and-security/) (Online, AI Connect)
+- **Jun 14–16**: [Gartner Cybersecurity & Risk Management Summit 2027](https://www.gartner.com/en/conferences/na/security-risk-management-us) (National Harbor, MD, Gartner)
 - **Jul 29**: [Plug & Play: Building Privacy Controls into an AI Workflow](https://aiconnect.enterprises/webinars/2027/plug-and-play-building-privacy-controls-into-an-ai-workflow/) (Online, AI Connect)
 - **Jul 31 – Aug 5**: [Black Hat USA 2027](https://www.blackhat.com/) (Las Vegas, Black Hat (Informa))
 - **Aug 3**: [The AI Summit at Black Hat USA 2027](https://www.blackhat.com/) (Las Vegas, Informa)
@@ -291,6 +312,7 @@ Data platform, data engineering and AI engineering events.
 - **Jun 7–10**: [Snowflake Summit 2027](https://www.snowflake.com/en/summit/) (San Francisco, Snowflake)
 - **Jun 16–17**: [AI & Big Data Expo North America 2027](https://www.ai-expo.net/northamerica/) (San Jose, TechEx)
 - **Jun 21–24**: [Databricks Data + AI Summit 2027](https://www.databricks.com/dataaisummit) (San Francisco + virtual, Databricks)
+- **Jun 29 – Jul 1**: [AI Engineer World's Fair 2027](https://www.ai.engineer/worldsfair/2027) (San Francisco, AI Engineer)
 - **Jul 6**: [Scaling AI Infrastructure: Compute, Storage, and Networking](https://aiconnect.enterprises/webinars/2027/scaling-ai-infrastructure-compute-storage-and-networking/) (Online, AI Connect)
 - **Sep 7**: [Data Foundations for AI: Quality, Access, and Business Meaning](https://aiconnect.enterprises/webinars/2027/data-foundations-for-ai-quality-access-and-business-meaning/) (Online, AI Connect)
 - **Nov 4**: [Context Engineering in Production: Memory, Freshness, and Relevance](https://aiconnect.enterprises/webinars/2027/context-engineering-in-production-memory-freshness-and-relevance/) (Online, AI Connect)
@@ -309,6 +331,8 @@ Events and webinars with dedicated AI governance, risk and accountability conten
 
 - **Mar 8–10**: [Gartner Data & Analytics Summit 2027](https://www.gartner.com/en/conferences/na/data-analytics-us) (Orlando, Gartner)
 - **Mar 16**: [Building an AI Governance Operating Model: Who Decides, Who Reviews, Who Signs Off](https://aiconnect.enterprises/webinars/2027/building-an-ai-governance-operating-model-who-decides-who-reviews-who-signs-off/) (Online, AI Connect)
+- **Mar 21–24**: [IAPP Global Summit 2027](https://iapp.org/conference/iapp-global-summit) (Washington, DC, IAPP)
+- **Apr 5–8**: [IAPP UK Intensive + AI Governance Global 2027](https://iapp.org/conference/iapp-uk-intensive) (London, UK, IAPP)
 - **Jun 21–24**: [Databricks Data + AI Summit 2027](https://www.databricks.com/dataaisummit) (San Francisco + virtual, Databricks)
 - **Jun 29**: [Who Owns AI Risk? Defining Accountability Across the Enterprise](https://aiconnect.enterprises/webinars/2027/who-owns-ai-risk-defining-accountability-across-the-enterprise/) (Online, AI Connect)
 - **Jul 20**: [Agentic AI Showcase: Governance Across the Agent Lifecycle](https://aiconnect.enterprises/webinars/2027/agentic-ai-showcase-governance-across-the-agent-lifecycle/) (Online, AI Connect)
@@ -416,7 +440,7 @@ Free live webinars on enterprise AI, held online. Times and registration are on 
 
 ## Contributing
 
-Suggestions are welcome via [issue or pull request](CONTRIBUTING.md). Only events with an official event page and published dates are listed. Dates were last verified on 2026-12-19; always confirm on the organizer's site before booking travel.
+Suggestions are welcome via [issue or pull request](CONTRIBUTING.md). Only events with an official event page and published dates are listed. Dates were last verified on 2026-12-21; always confirm on the organizer's site before booking travel.
 
 ## License
 

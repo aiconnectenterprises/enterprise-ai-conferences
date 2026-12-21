@@ -36,7 +36,7 @@
     "audience": "Enterprise data and AI practitioners and leaders (free)",
     "topics": "webinar",
     "url": "https://aiconnect.enterprises/webinars/2027/your-first-90-days-with-ai-agents-what-a-real-rollout-looks-like/",
-    "last_verified": "2026-12-19"
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Agentic AI in Action: 10-Minute Demos From the Frontier",
@@ -117,6 +117,19 @@
     "last_verified": "2026-12-19"
   },
   {
+    "name": "Big Data & AI World 2027",
+    "start_date": "2027-03-10",
+    "end_date": "2027-03-11",
+    "city": "London",
+    "country": "UK",
+    "format": "in-person",
+    "organizer": "CloserStill Media",
+    "audience": "Chief data officers, data engineers, analytics and AI leaders",
+    "topics": "data management; analytics; AI",
+    "url": "https://www.techshowlondon.co.uk/big-data-ai-world",
+    "last_verified": "2026-12-21"
+  },
+  {
     "name": "NVIDIA GTC 2027",
     "start_date": "2027-03-15",
     "end_date": "2027-03-18",
@@ -141,6 +154,19 @@
     "topics": "webinar",
     "url": "https://aiconnect.enterprises/webinars/2027/building-an-ai-governance-operating-model-who-decides-who-reviews-who-signs-off/",
     "last_verified": "2026-12-19"
+  },
+  {
+    "name": "IAPP Global Summit 2027",
+    "start_date": "2027-03-21",
+    "end_date": "2027-03-24",
+    "city": "Washington, DC",
+    "country": "US",
+    "format": "in-person",
+    "organizer": "IAPP",
+    "audience": "Privacy, AI governance and cybersecurity law professionals",
+    "topics": "AI governance; privacy; cybersecurity law",
+    "url": "https://iapp.org/conference/iapp-global-summit",
+    "last_verified": "2026-12-21"
   },
   {
     "name": "AI Enterprise Executive Dinner New York City 2027",
@@ -180,6 +206,19 @@
     "topics": "webinar",
     "url": "https://aiconnect.enterprises/webinars/2027/ai-security-demo-day-evaluating-controls-across-the-ai-stack/",
     "last_verified": "2026-12-19"
+  },
+  {
+    "name": "IAPP UK Intensive + AI Governance Global 2027",
+    "start_date": "2027-04-05",
+    "end_date": "2027-04-08",
+    "city": "London",
+    "country": "UK",
+    "format": "in-person",
+    "organizer": "IAPP",
+    "audience": "Privacy and AI governance professionals",
+    "topics": "AI governance; data protection",
+    "url": "https://iapp.org/conference/iapp-uk-intensive",
+    "last_verified": "2026-12-21"
   },
   {
     "name": "RSAC 2027 Conference",
@@ -546,6 +585,19 @@
     "last_verified": "2026-12-19"
   },
   {
+    "name": "Gartner Cybersecurity & Risk Management Summit 2027",
+    "start_date": "2027-06-14",
+    "end_date": "2027-06-16",
+    "city": "National Harbor, MD",
+    "country": "US",
+    "format": "in-person",
+    "organizer": "Gartner",
+    "audience": "CISOs and cybersecurity leaders",
+    "topics": "cybersecurity; risk management; AI security",
+    "url": "https://www.gartner.com/en/conferences/na/security-risk-management-us",
+    "last_verified": "2026-12-21"
+  },
+  {
     "name": "AI & Big Data Expo North America 2027",
     "start_date": "2027-06-16",
     "end_date": "2027-06-17",
@@ -570,6 +622,19 @@
     "topics": "enterprise AI strategy; governance; agentic AI",
     "url": "https://aiconnect.enterprises/events/align/dallas/",
     "last_verified": "2026-12-19"
+  },
+  {
+    "name": "VivaTech 2027",
+    "start_date": "2027-06-16",
+    "end_date": "2027-06-19",
+    "city": "Paris",
+    "country": "France",
+    "format": "in-person",
+    "organizer": "VivaTech",
+    "audience": "Startups, enterprises and investors",
+    "topics": "AI; startups; technology",
+    "url": "https://vivatech.com/",
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Databricks Data + AI Summit 2027",
@@ -609,6 +674,19 @@
     "topics": "webinar",
     "url": "https://aiconnect.enterprises/webinars/2027/executive-roundtable-operating-ai-across-the-enterprise-q3/",
     "last_verified": "2026-12-19"
+  },
+  {
+    "name": "AI Engineer World's Fair 2027",
+    "start_date": "2027-06-29",
+    "end_date": "2027-07-01",
+    "city": "San Francisco",
+    "country": "US",
+    "format": "in-person",
+    "organizer": "AI Engineer",
+    "audience": "AI engineers, founders and AI leaders",
+    "topics": "AI engineering; agents; context engineering",
+    "url": "https://www.ai.engineer/worldsfair/2027",
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Who Owns AI Risk? Defining Accountability Across the Enterprise",
@@ -999,6 +1077,19 @@
     "topics": "enterprise AI leadership",
     "url": "https://aiconnect.enterprises/events/executive-dinners/san-francisco/",
     "last_verified": "2026-12-19"
+  },
+  {
+    "name": "World Summit AI 2027",
+    "start_date": "2027-10-06",
+    "end_date": "2027-10-07",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "format": "in-person",
+    "organizer": "World Summit AI",
+    "audience": "Enterprise leaders, researchers and startups",
+    "topics": "enterprise AI; agentic AI; AI governance",
+    "url": "https://worldsummit.ai/",
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Private and Sovereign AI: Choosing Where Enterprise AI Runs",
